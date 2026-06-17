@@ -30,76 +30,102 @@
 		<link rel="stylesheet" href="css/styles.css">
 		<link rel="stylesheet" href="css/fonts.css">
 
+		<link rel="stylesheet" href="css/response_1439.css" media="print, (max-width: 1439px)">
 		<link rel="stylesheet" href="css/response_1279.css" media="print, (max-width: 1279px)">
 		<link rel="stylesheet" href="css/response_1023.css" media="print, (max-width: 1023px)">
 		<link rel="stylesheet" href="css/response_767.css" media="print, (max-width: 767px)">
-		<link rel="stylesheet" href="css/response_479.css" media="(max-width: 479px)">
 	</head>
 
 	<body>
 		<div class="wrap">
 			<div class="main">
 				<header>
-					<div class="cont">
-						<div class="logo">
-							<img src="images/logo.svg" alt="">
+					<div class="scroll">
+						<div class="cont">
+							<div class="logo">
+								<img src="images/logo.svg" alt="">
 
-							<span>Национальные<br> благотворительные<br> инициативы</span>
-						</div>
-
-						<nav class="menu">
-							<div class="item">
-								<button class="btn scroll_btn" data-anchor="anchor1">О фонде</button>
+								<span>Национальные<br> благотворительные<br> инициативы</span>
 							</div>
 
-							<div class="item">
-								<button class="btn scroll_btn" data-anchor="anchor2">Как помочь?</button>
-							</div>
+							<nav class="menu">
+								<div class="item">
+									<button class="btn scroll_btn" data-anchor="anchor1">О фонде</button>
+								</div>
 
-							<div class="item">
-								<button class="btn scroll_btn" data-anchor="anchor3">Стать волонтером</button>
-							</div>
+								<div class="item">
+									<button class="btn scroll_btn" data-anchor="anchor2">Как помочь?</button>
+								</div>
 
-							<div class="item">
-								<button class="btn scroll_btn" data-anchor="anchor4">Вопросы и ответы</button>
-							</div>
+								<div class="item">
+									<button class="btn scroll_btn" data-anchor="anchor3">Стать волонтером</button>
+								</div>
 
-							<div class="item">
-								<button class="btn scroll_btn" data-anchor="anchor5">Партнеры</button>
-							</div>
-						</nav>
+								<div class="item">
+									<button class="btn scroll_btn" data-anchor="anchor4">Вопросы и ответы</button>
+								</div>
 
-						<div class="contacts">
-							<div class="socials">
-								<a href="/" target="_blank" rel="noopener nofollow" class="max_link">
-									<svg class="icon"><use xlink:href="images/sprite.svg#ic_max"></use></svg>
+								<div class="item">
+									<button class="btn scroll_btn" data-anchor="anchor5">Партнеры</button>
+								</div>
+							</nav>
+
+							<div class="contacts">
+								<div class="socials">
+									<a href="/" target="_blank" rel="noopener nofollow" class="max_link">
+										<svg class="icon"><use xlink:href="images/sprite.svg#ic_max"></use></svg>
+
+										<picture class="icon_color">
+											<img src="images/ic_max.svg" alt="" loading="lazy">
+										</picture>
+									</a>
+
+									<a href="/" target="_blank" rel="noopener nofollow" class="tg_link">
+										<svg class="icon"><use xlink:href="images/sprite.svg#ic_tg"></use></svg>
+
+										<picture class="icon_color">
+											<img src="images/ic_tg.svg" alt="" loading="lazy">
+										</picture>
+									</a>
+								</div>
+
+								<a href="tel:8 (800) 533-90-55" class="phone">
+									<svg class="icon"><use xlink:href="images/sprite.svg#ic_phone"></use></svg>
+
+									<span>8 (800) 533-90-55</span>
 								</a>
-
-								<a href="/" target="_blank" rel="noopener nofollow" class="tg_link">
-									<svg class="icon"><use xlink:href="images/sprite.svg#ic_tg"></use></svg>
-								</a>
 							</div>
-
-							<a href="tel:8 (800) 533-90-55" class="phone">
-								<svg class="icon"><use xlink:href="images/sprite.svg#ic_phone"></use></svg>
-
-								<span>8 (800) 533-90-55</span>
-							</a>
 						</div>
 					</div>
+
+					<picture class="bg_logo">
+						<img src="images/bg_logo_footer.svg" alt="" loading="lazy">
+					</picture>
 				</header>
 
 
 				<section class="mob_header">
-					<div class="cont">
-						<div class="logo">
-							<img src="images/logo.svg" alt="">
-						</div>
+					<div class="logo">
+						<img src="images/logo.svg" alt="">
 
-						<button class="mob_menu_btn">
-							<span></span>
-						</button>
+						<span>Национальные<br> благотворительные<br> инициативы</span>
 					</div>
+
+					<div class="socials">
+						<a href="/" target="_blank" rel="noopener nofollow" class="max_link">
+							<svg class="icon"><use xlink:href="images/sprite.svg#ic_max"></use></svg>
+						</a>
+
+						<a href="/" target="_blank" rel="noopener nofollow" class="tg_link">
+							<svg class="icon"><use xlink:href="images/sprite.svg#ic_tg"></use></svg>
+						</a>
+					</div>
+
+					<button class="mob_menu_btn">
+						<svg class="icon"><use xlink:href="images/sprite.svg#ic_menu"></use></svg>
+
+						<svg class="icon"><use xlink:href="images/sprite.svg#ic_close"></use></svg>
+					</button>
 				</section>
 
 
@@ -121,6 +147,11 @@
 									</div>
 
 									<picture class="image">
+										<source
+											media="(max-width: 767px)"
+											srcset="images/tmp/main_slider_img1_mob.jpg 1x, images/tmp/main_slider_img1_mob@2x.jpg 2x"
+										>
+
 										<source srcset="images/tmp/main_slider_img1.jpg 1x, images/tmp/main_slider_img1@2x.jpg 2x">
 
 										<img src="images/tmp/main_slider_img1.jpg" alt="" fetchpriority="high" class="cover">
@@ -141,6 +172,11 @@
 									</div>
 
 									<picture class="image">
+										<source
+											media="(max-width: 767px)"
+											srcset="images/tmp/main_slider_img2_mob.jpg 1x, images/tmp/main_slider_img2_mob@2x.jpg 2x"
+										>
+
 										<source srcset="images/tmp/main_slider_img2.jpg 1x, images/tmp/main_slider_img2@2x.jpg 2x">
 
 										<img src="images/tmp/main_slider_img2.jpg" alt="" loading="lazy" class="cover">
@@ -161,9 +197,14 @@
 									</div>
 
 									<picture class="image">
+										<source
+											media="(max-width: 767px)"
+											srcset="images/tmp/main_slider_img3_mob.jpg 1x, images/tmp/main_slider_img3_mob@2x.jpg 2x"
+										>
+
 										<source srcset="images/tmp/main_slider_img3.jpg 1x, images/tmp/main_slider_img3@2x.jpg 2x">
 
-										<img src="images/tmp/main_slider_img3.jpg" alt="" loading="lazy">
+										<img src="images/tmp/main_slider_img3.jpg" alt="" loading="lazy" class="cover">
 									</picture>
 								</div>
 
@@ -181,9 +222,14 @@
 									</div>
 
 									<picture class="image">
+										<source
+											media="(max-width: 767px)"
+											srcset="images/tmp/main_slider_img4_mob.jpg 1x, images/tmp/main_slider_img4_mob@2x.jpg 2x"
+										>
+
 										<source srcset="images/tmp/main_slider_img4.jpg 1x, images/tmp/main_slider_img4@2x.jpg 2x">
 
-										<img src="images/tmp/main_slider_img4.jpg" alt="" loading="lazy">
+										<img src="images/tmp/main_slider_img4.jpg" alt="" loading="lazy" class="cover">
 									</picture>
 								</div>
 							</div>
@@ -260,7 +306,7 @@
 								<picture class="thumb">
 									<source srcset="images/tmp/event_thumb1.jpg 1x, images/tmp/event_thumb1@2x.jpg 2x">
 
-									<img src="images/tmp/event_thumb1.jpg" alt="" loading="lazy">
+									<img src="images/tmp/event_thumb1.jpg" alt="" loading="lazy" class="cover">
 								</picture>
 
 								<div class="info">
@@ -278,7 +324,7 @@
 								<picture class="thumb">
 									<source srcset="images/tmp/event_thumb2.jpg 1x, images/tmp/event_thumb2@2x.jpg 2x">
 
-									<img src="images/tmp/event_thumb2.jpg" alt="" loading="lazy">
+									<img src="images/tmp/event_thumb2.jpg" alt="" loading="lazy" class="cover">
 								</picture>
 
 								<div class="info">
@@ -296,7 +342,7 @@
 								<picture class="thumb">
 									<source srcset="images/tmp/event_thumb3.jpg 1x, images/tmp/event_thumb3@2x.jpg 2x">
 
-									<img src="images/tmp/event_thumb3.jpg" alt="" loading="lazy">
+									<img src="images/tmp/event_thumb3.jpg" alt="" loading="lazy" class="cover">
 								</picture>
 
 								<div class="info">
@@ -314,7 +360,7 @@
 								<picture class="thumb">
 									<source srcset="images/tmp/event_thumb4.jpg 1x, images/tmp/event_thumb4@2x.jpg 2x">
 
-									<img src="images/tmp/event_thumb4.jpg" alt="" loading="lazy">
+									<img src="images/tmp/event_thumb4.jpg" alt="" loading="lazy" class="cover">
 								</picture>
 
 								<div class="info">
@@ -332,7 +378,7 @@
 								<picture class="thumb">
 									<source srcset="images/tmp/event_thumb5.jpg 1x, images/tmp/event_thumb5@2x.jpg 2x">
 
-									<img src="images/tmp/event_thumb5.jpg" alt="" loading="lazy">
+									<img src="images/tmp/event_thumb5.jpg" alt="" loading="lazy" class="cover">
 								</picture>
 
 								<div class="info">
@@ -350,7 +396,7 @@
 								<picture class="thumb">
 									<source srcset="images/tmp/event_thumb6.jpg 1x, images/tmp/event_thumb6@2x.jpg 2x">
 
-									<img src="images/tmp/event_thumb6.jpg" alt="" loading="lazy">
+									<img src="images/tmp/event_thumb6.jpg" alt="" loading="lazy" class="cover">
 								</picture>
 
 								<div class="info">
@@ -402,7 +448,33 @@
 									</button>
 
 									<div class="popover_modal" id="popover_modal1" popover style="--anchor: --popover_btn-1">
+										<button type="button" class="btn">
+											<span>На уставную деятельность</span>
+										</button>
 
+										<button type="button" class="btn">
+											<span>Помощь детям</span>
+										</button>
+
+										<button type="button" class="btn">
+											<span>Финансирование детского спорта</span>
+										</button>
+
+										<button type="button" class="btn">
+											<span>Помощь ветеранам</span>
+										</button>
+
+										<button type="button" class="btn">
+											<span>Помощь многодетным семьям</span>
+										</button>
+
+										<button type="button" class="btn">
+											<span>Помощь пенсионерам</span>
+										</button>
+
+										<button type="button" class="btn">
+											<span>На уставную деятельность</span>
+										</button>
 									</div>
 
 									<button type="button" class="popover_btn" popovertarget="popover_modal2" style="--anchor: --popover_btn-2">
@@ -414,7 +486,45 @@
 									</button>
 
 									<div class="popover_modal" id="popover_modal2" popover style="--anchor: --popover_btn-2">
+										<button type="button" class="btn">
+											<picture class="icon">
+												<img src="images/payment_logo1.svg" alt="" loading="lazy">
+											</picture>
 
+											<span>Банковской картой</span>
+										</button>
+
+										<button type="button" class="btn">
+											<picture class="icon">
+												<img src="images/payment_logo2.png" alt="" loading="lazy">
+											</picture>
+
+											<span>СБП</span>
+										</button>
+
+										<button type="button" class="btn">
+											<picture class="icon">
+												<img src="images/payment_logo3.png" alt="" loading="lazy">
+											</picture>
+
+											<span>SberPay</span>
+										</button>
+
+										<button type="button" class="btn">
+											<picture class="icon">
+												<img src="images/payment_logo4.png" alt="" loading="lazy">
+											</picture>
+
+											<span>T-Pay</span>
+										</button>
+
+										<button type="button" class="btn">
+											<picture class="icon">
+												<img src="images/payment_logo5.png" alt="" loading="lazy">
+											</picture>
+
+											<span>МИР-Pay</span>
+										</button>
 									</div>
 
 									<div class="submit">
@@ -537,55 +647,57 @@
 									</div>
 
 									<div class="col center">
-										<table class="banks">
-											<thead>
-												<tr>
-													<th></th>
+										<div class="banks_wrap">
+											<table class="banks">
+												<thead>
+													<tr>
+														<th></th>
 
-													<th>
-														<picture class="image">
-															<source srcset="images/tmp/bank_logo1.png 1x, images/tmp/bank_logo1@2x.png 2x">
+														<th>
+															<picture class="image">
+																<source srcset="images/tmp/bank_logo1.png 1x, images/tmp/bank_logo1@2x.png 2x">
 
-															<img src="images/tmp/bank_logo1.png" alt="" loading="lazy">
-														</picture>
-													</th>
+																<img src="images/tmp/bank_logo1.png" alt="" loading="lazy">
+															</picture>
+														</th>
 
-													<th>
-														<picture class="image">
-															<source srcset="images/tmp/bank_logo2.png 1x, images/tmp/bank_logo2@2x.png 2x">
+														<th>
+															<picture class="image">
+																<source srcset="images/tmp/bank_logo2.png 1x, images/tmp/bank_logo2@2x.png 2x">
 
-															<img src="images/tmp/bank_logo2.png" alt="" loading="lazy">
-														</picture>
-													</th>
-												</tr>
-											</thead>
+																<img src="images/tmp/bank_logo2.png" alt="" loading="lazy">
+															</picture>
+														</th>
+													</tr>
+												</thead>
 
-											<tbody>
-												<tr>
-													<td><span>Наименование банка:</span></td>
-													<td>ООО «Банк Точка»</td>
-													<td>ПАО «Банк ПСБ»</td>
-												</tr>
+												<tbody>
+													<tr>
+														<td><span>Наименование банка:</span></td>
+														<td>ООО «Банк Точка»</td>
+														<td>ПАО «Банк ПСБ»</td>
+													</tr>
 
-												<tr>
-													<td><span>Расчётный счёт:</span></td>
-													<td>40703810420000008596</td>
-													<td>40703810700000002973</td>
-												</tr>
+													<tr>
+														<td><span>Расчётный счёт:</span></td>
+														<td>40703810420000008596</td>
+														<td>40703810700000002973</td>
+													</tr>
 
-												<tr>
-													<td><span>Кор. счет:</span></td>
-													<td>30101810745374525104</td>
-													<td>30101810400000000555</td>
-												</tr>
+													<tr>
+														<td><span>Кор. счет:</span></td>
+														<td>30101810745374525104</td>
+														<td>30101810400000000555</td>
+													</tr>
 
-												<tr>
-													<td><span>БИК:</span></td>
-													<td>044525104</td>
-													<td>044525555</td>
-												</tr>
-											</tbody>
-										</table>
+													<tr>
+														<td><span>БИК:</span></td>
+														<td>044525104</td>
+														<td>044525555</td>
+													</tr>
+												</tbody>
+											</table>
+										</div>
 
 										<a href="/" download class="download_link">
 											<span>Скачать реквизиты PDF</span>
@@ -1098,18 +1210,34 @@
 							<div class="grid_row">
 								<a href="/" target="_blank" rel="noopener nofollow" class="max_link">
 									<svg class="icon"><use xlink:href="images/sprite.svg#ic_max"></use></svg>
+
+									<picture class="icon_color">
+										<img src="images/ic_max.svg" alt="" loading="lazy">
+									</picture>
 								</a>
 
 								<a href="/" target="_blank" rel="noopener nofollow" class="tg_link">
 									<svg class="icon"><use xlink:href="images/sprite.svg#ic_tg"></use></svg>
+
+									<picture class="icon_color">
+										<img src="images/ic_tg.svg" alt="" loading="lazy">
+									</picture>
 								</a>
 
 								<a href="/" target="_blank" rel="noopener nofollow" class="vk_link">
 									<svg class="icon"><use xlink:href="images/sprite.svg#ic_vk"></use></svg>
+
+									<picture class="icon_color">
+										<img src="images/ic_vk.svg" alt="" loading="lazy">
+									</picture>
 								</a>
 
 								<a href="/" target="_blank" rel="noopener nofollow" class="r_link">
 									<svg class="icon"><use xlink:href="images/sprite.svg#ic_r"></use></svg>
+
+									<picture class="icon_color">
+										<img src="images/ic_r.svg" alt="" loading="lazy">
+									</picture>
 								</a>
 							</div>
 						</div>

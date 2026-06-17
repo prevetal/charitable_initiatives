@@ -45,6 +45,10 @@ document.addEventListener('DOMContentLoaded', function() {
 					behavior: 'smooth',
 					block: 'start'
 				}, 1000)
+
+				$('.mob_header .mob_menu_btn').removeClass('active')
+				$('body').removeClass('lock')
+				$('header').removeClass('show')
 			})
 		})
 	}
@@ -88,13 +92,30 @@ document.addEventListener('DOMContentLoaded', function() {
 	})
 
 
+	// Popover select
+	$('.popover_modal .btn').click(function(e) {
+		e.preventDefault()
+
+		const modal = $(this).closest('.popover_modal')
+
+		modal.find('.btn').removeClass('selected')
+		$(this).addClass('selected')
+
+		modal.prev('.popover_btn')
+			.find('span')
+			.text($(this).text())
+
+		modal[0].hidePopover()
+	})
+
+
 	// Mob. menu
-	$('.mob_header .mob_menu_btn, .overlay').click((e) => {
+	$('.mob_header .mob_menu_btn').click((e) => {
 		e.preventDefault()
 
 		$('.mob_header .mob_menu_btn').toggleClass('active')
 		$('body').toggleClass('lock')
-		$('.mob_menu, .overlay').toggleClass('show')
+		$('header').toggleClass('show')
 	})
 
 

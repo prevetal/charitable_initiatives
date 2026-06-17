@@ -1,0 +1,102 @@
+@media print,
+(max-width: 1439px)
+{
+    /*-------------------
+        Global styles
+    -------------------*/
+    :root
+    {
+        --block_head_offset: 40px;
+        --block_head_offset_s: 32px;
+        --block_padding_l: 40px;
+        --block_padding: 32px;
+        --block_padding_s: 24px;
+        --outside_gap_l: 100px;
+        --outside_gap: 92px;
+        --outside_gap_s: 80px;
+    }
+
+
+
+    /*------------
+        Events
+    ------------*/
+    .events
+    {
+        .grid_row
+        {
+            --gap_x: var(--inner_gap_l);
+            --gap_y: var(--inner_gap_l);
+        }
+    }
+
+
+
+    /*-------------------
+        Make donation
+    -------------------*/
+    .make_donation
+    {
+        .sms
+        {
+            .for_subscribers
+            {
+                width: calc(100% - 358px);
+            }
+        }
+    }
+
+
+
+    /*----------------------
+        Become volunteer
+    ----------------------*/
+    .become_volunteer
+    {
+        .block_head
+        {
+            width: 432px;
+
+
+            .desc
+            {
+                width: 328px;
+            }
+        }
+
+
+        .image
+        {
+            right: 380px;
+
+            width: 428px;
+        }
+    }
+
+
+
+    /*------------------
+        Action block
+    ------------------*/
+    .action_block
+    {
+        .data
+        {
+            padding-block: var(--block_padding_l);
+            padding-inline: var(--block_padding_l);
+        }
+    }
+
+
+
+    /*------------
+        Footer
+    ------------*/
+    footer
+    {
+        .data
+        {
+            padding-block: 60px 48px;
+        }
+    }
+}
